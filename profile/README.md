@@ -42,7 +42,7 @@ For a trip of a few days, Kitway plans each day and keeps the days in one place.
 - No account: Kitway does not ask for your name, email or phone number.
 - No advertising, and no tracking across other companies' apps and websites.
 - Plans and memories stay on your iPhone. Memories sync through your own iCloud.
-- Kitway does not store your position, and plan requests get only the city.
+- Kitway does not store your position. Plan requests get the city and its region, not your position.
 - The website loads nothing from third parties: no web fonts, CDNs, analytics or cookies.
 
 The app uses Google's Firebase for anonymous sign-in, plan generation, usage analytics
@@ -53,8 +53,8 @@ leaves your iPhone.
 ### Built with
 
 Swift · SwiftUI · Swift Concurrency · SwiftData · CloudKit · MapKit · StoreKit 2 ·
-Firebase AI Logic — a modular Swift Package architecture, localized in eight languages,
-with complete Dark Mode support.
+Firebase AI Logic — a modular Swift Package architecture, with complete Dark Mode support.
+The app is localized in eight languages; the website is in English and Ukrainian.
 
 ---
 
